@@ -608,3 +608,18 @@ body {
   .schedule-time { font-size: 0.7rem; letter-spacing: 1px; }
   .schedule-name { font-size: 1.05rem; }
 }
+
+/* ---- Our Story: compact chapters ---- */
+.story-list { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 900px; margin: 0 auto; }
+.story-card { background: rgba(255,255,255,0.7); border: 1px solid var(--color-border-gold); padding: 22px 24px; text-align: center; }
+.story-card .section-subtitle { margin-bottom: 4px; display: block; }
+.story-card h3 { font-size: 1.5rem; margin: 0 0 8px; }
+.story-card p { font-family: var(--font-serif); font-size: 1.05rem; line-height: 1.55; margin: 0; }
+.story-card-wide { grid-column: 1 / -1; }
+.story-list { max-width: 820px; }
+@media (max-width: 720px) {
+  .story-list { grid-template-columns: 1fr; gap: 14px; }
+  .story-card { padding: 18px 18px; }
+  .story-card h3 { font-size: 1.35rem; }
+  .story-card p { font-size: 1rem; }
+}
