@@ -1,0 +1,81 @@
+/* -----------------------------------------------------------------
+   SUBIN & SHIMYA — LUXURY INTERACTIVE WEDDING WEBSITE
+   Cinematic Animations & Keyframes
+   ----------------------------------------------------------------- */
+
+/* Slow Painted Background Photo Zoom */
+@keyframes paintedZoom {
+  0% {
+    transform: scale(1.02) translate(0, 0);
+  }
+  50% {
+    transform: scale(1.08) translate(-1%, -1%);
+  }
+  100% {
+    transform: scale(1.02) translate(0, 0);
+  }
+}
+
+/* Equalizer Sound Waves */
+@keyframes soundBar {
+  0%, 100% { height: 4px; }
+  50% { height: 16px; }
+}
+
+/* Ocean Wave SVG Motion */
+@keyframes oceanWaveMotion {
+  0% { transform: translateX(0) translateZ(0) scaleY(1); }
+  50% { transform: translateX(-25%) translateZ(0) scaleY(1.08); }
+  100% { transform: translateX(-50%) translateZ(0) scaleY(1); }
+}
+
+.animated-ocean-wave {
+  animation: oceanWaveMotion 14s linear infinite;
+}
+
+/* Soft Floating Effect */
+@keyframes floatSoft {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(1.5deg); }
+}
+
+.float-element {
+  animation: floatSoft 6s ease-in-out infinite;
+}
+
+/* Gold Shimmer Glow */
+@keyframes goldShimmer {
+  0%, 100% { opacity: 0.6; filter: drop-shadow(0 0 6px rgba(197, 160, 89, 0.3)); }
+  50% { opacity: 1; filter: drop-shadow(0 0 16px rgba(197, 160, 89, 0.7)); }
+}
+
+.gold-glow {
+  animation: goldShimmer 4s ease-in-out infinite;
+}
+
+/* Animated Travel Flight Path Dash Offset */
+@keyframes flightPathDash {
+  to { stroke-dashoffset: -40; }
+}
+
+.animated-travel-route {
+  stroke-dasharray: 8 8;
+  animation: flightPathDash 2s linear infinite;
+}
+
+/* Scroll Reveal Classes */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s cubic-bezier(0.22, 1, 0.36, 1), transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger Delays */
+.delay-1 { transition-delay: 0.15s; }
+.delay-2 { transition-delay: 0.3s; }
+.delay-3 { transition-delay: 0.45s; }
